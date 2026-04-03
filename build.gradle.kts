@@ -19,9 +19,13 @@ taboolib {
         install(MinecraftChat)
         install(MinecraftEffect)
         install(BukkitHook)
+        install(BukkitNMS, BukkitNMSUtil)
     }
     description {
         name = "BaikirutoKether"
+        dependencies {
+            name("Baikiruto")
+        }
     }
     version { taboolib = "6.2.4-e7fd043" }
 }
